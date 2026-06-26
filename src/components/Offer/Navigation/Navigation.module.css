@@ -1,0 +1,19 @@
+.nav {
+    display: flex;
+    margin-left: 120px;
+}
+
+.nav_link {
+    content: '';
+    list-style-type: none;
+    width: 170px;
+    height: 16px;
+    border: 1px solid #45C436;
+    border-radius: 89px;
+    margin-right: 30px;
+    cursor: pointer;
+}
+
+.active {
+    background-color: #45C436;
+}

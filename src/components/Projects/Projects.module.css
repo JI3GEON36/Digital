@@ -1,0 +1,19 @@
+.Project {
+    margin-top: 200px;
+}
+
+.Project_container {
+    margin: 0 250px;
+}
+
+.title {
+    font-size: 46px;
+    font-weight: 600;
+    color: #222;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.holder {
+    margin-left: 100px;
+}

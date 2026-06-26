@@ -1,0 +1,77 @@
+.container {
+    margin: 0 250px;
+    display: flex;
+    align-items: center;
+}
+
+.main {
+    background-image: url('./background.png');
+    background-repeat: no-repeat;
+    padding-top: 100px;
+    padding-bottom: 150px;
+        
+}
+
+.section_titles {
+    margin-right: 100px;
+}
+
+.title {
+    font-size: 56px;
+    font-weight: 600;
+}
+
+.titleColor {
+    color: #45C436;
+}
+
+.subTitle {
+    font-size: 34px;
+    font-weight: 400;
+    margin-top:15px;
+}
+
+.desc {
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.descArea {
+    font-size: 18px;
+    font-weight: 400;
+    margin-left: 10px;
+}
+
+.sendButton {
+    background-color: #45C436;
+    width: 324px;
+    height: 72px;
+    border-radius: 61px;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: left;
+    padding-left: 40px;
+    cursor: pointer;
+}
+
+.bookImageBtn {
+    position: relative;
+    top: 50px;
+    right: 170px;
+    cursor: pointer;
+}
+
+.money {
+    position: absolute;
+    right: 400px;
+    top: 660px;
+}
+
+.phone {
+  position: absolute;
+  left: 985px;
+  bottom: 185px;
+}

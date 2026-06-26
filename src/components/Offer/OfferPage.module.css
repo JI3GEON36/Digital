@@ -1,0 +1,48 @@
+.main_offer_page {
+    padding-top: 200px;
+}
+
+.container {
+  margin: 0 250px;
+}
+
+.titles {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.titles::before {
+    content: '';
+    border: 1px solid #45C436;
+    width: 220px;
+    height: 75px;
+    border-radius: 50%;
+    position: absolute;
+    left: 534px;
+    bottom: 87px;
+}
+
+.titles::after {
+    content: '';
+    background-color: #45C436;
+    box-shadow: 0 0 20px 10px rgba(74, 222, 128, 0.4);
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    position: absolute;
+    left: 300px;
+    bottom: 113px;
+}
+
+.mainTitle {
+    text-align: center;
+    font-size: 46px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.subTitle {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 400;
+}

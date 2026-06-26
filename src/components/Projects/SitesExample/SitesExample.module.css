@@ -1,0 +1,19 @@
+.examples {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 60px;
+}
+
+.button {
+    width: 227px;
+    height: 72px;
+    border-radius: 61px;
+    font-size: 18px;
+    font-weight: 400;
+    color: #fff;
+    background-color: #45C436;
+    border: none;
+    margin: 0 auto;
+    margin-top: 60px;
+    cursor: pointer;
+}

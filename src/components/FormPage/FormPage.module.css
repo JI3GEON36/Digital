@@ -1,0 +1,35 @@
+.title {
+    font-size: 46px;
+    font-weight: 600;
+    padding-top: 100px;
+    margin-bottom: 130px;
+    text-align: center;
+}
+
+.title_accent {
+    color: #45C436;
+}
+
+.container {
+    margin: 0 250px;
+}
+
+.FormPage {
+    background-image: url('./form_background.png');
+    background-repeat: no-repeat;
+    background-size: 100vw;
+}
+
+.Form_container {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.img {
+    position: absolute;
+    display: block;
+    z-index: 2;
+    top: 0;
+    right: 130px;
+}

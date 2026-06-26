@@ -1,0 +1,36 @@
+.btns {
+    display: flex;
+    align-items: center;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: 400;
+    color: #222;
+    margin-right: 50px;
+}
+
+.btns_container {
+    display: flex;
+    align-items: center;
+}
+
+.btn {
+    font-size: 16px;
+    font-weight: 400;
+    background-color: #45C436;
+    border: 1px solid #15B602;
+    border-radius: 124px;
+    padding: 12px 24px;
+    color: #fff;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+.active {
+    color: #d5d5d5;
+    font-size: 16px;
+    font-weight: 400;
+    background-color:#f6f6f6;
+    border-color: #D5D5D5;
+}

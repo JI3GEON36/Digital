@@ -1,0 +1,66 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 370px;
+    height: 591px;
+    background-color: #fff;
+    box-shadow: 0 5px 15px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.title {
+    font-weight: 400;
+    font-size: 26px;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.hr {
+    color: #C4C4C463;
+    opacity: 0.3;
+}
+
+.image {
+    display: block;
+    margin: 0 auto;
+    padding: 25px 0;
+}
+
+.priceContainer {
+    display: flex;
+    flex-direction: column;
+}
+
+.oldPrice {
+    padding-top: 20px;
+    color: #989897;
+    font-size: 18px;
+    font-weight: 400;
+    text-decoration: line-through red;
+    margin: 0 auto;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: 400;
+    color: #3CAA2F;
+    margin: 0 auto;
+    padding-top: 5px;
+}
+
+.cardButton {
+    display: block;
+    width: 227px;
+    height: 72px;
+    border-radius: 126px;
+    background-color: #45C436;
+    box-shadow: 0 5px 15px 0 rgba(0, 0, 0, 0.2);
+    border: none;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    margin: 0 auto;
+    margin-top: 25px;
+    cursor: pointer;
+}

@@ -1,0 +1,21 @@
+.question {
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 50px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.title_offer {
+    font-size: 34px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.Icons {
+    display: flex;
+    align-items: center;
+    margin-bottom: 60px;
+    cursor: pointer;
+}

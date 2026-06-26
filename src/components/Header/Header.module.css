@@ -1,0 +1,65 @@
+.header {
+    position: relative;
+}
+
+.container {
+    padding: 50px 250px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.burger_menu, .favorite_icon {
+    margin-right: 10px;
+}
+
+.header_holder_left, .logo {
+    display: flex;
+}
+
+.header_holder_left, .logo, .header_holder_right {
+    cursor: pointer;
+}
+
+.logo_image {
+    width: 63px;
+    height: 48px;
+    display: block;
+}
+
+.menu {
+    margin-top: 3px;
+    font-size: 16px;
+    font-weight:400;
+    margin-right: 20px;
+}
+
+.title {
+    font-size: 36px;
+    font-weight:400;
+}
+
+.number {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.callButton {
+    display: flex;
+    border: none;
+    font-size: 14px;
+    align-items: center;
+    width: 150px;
+    height: 25px;
+    background-color: #2AD200;
+    color: #000;
+    border-radius: 67px;
+    cursor: pointer;
+    margin-top: 5px;
+    padding: 14px 0;
+}
+
+.hr {
+   position: absolute;
+   top: 155px;
+   width: 100vmax;
+}
